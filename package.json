@@ -12,7 +12,7 @@
   "dependencies": {
     "5velte-ph4ser": "^1.0.0",
     "5velte-ps2": "github:easierbycode/svelte-ps2",
-    "phaser": "^4.2.1",
+    "phaser": "^4.3.0",
     "svelte": "^5.0.0"
   },
   "devDependencies": {
